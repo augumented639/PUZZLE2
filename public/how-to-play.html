@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How to Play – Arrow Escape</title>
+    <meta name="description" content="Learn the rules, scoring, star ratings, and winning strategies for Arrow Escape, the minimalist arrow logic puzzle game." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      :root {
+        --bg: #f4f1ea;
+        --surface: #ffffff;
+        --border: rgba(15, 23, 42, 0.1);
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #1d4ed8;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d131e;
+          --surface: #161f2e;
+          --border: rgba(248, 250, 252, 0.1);
+          --text: #f8fafc;
+          --muted: #cbd5e1;
+          --accent: #60a5fa;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 2rem 1rem;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 2rem;
+      }
+      h1 { margin-top: 0; font-size: 1.9rem; letter-spacing: -0.02em; }
+      h2 { font-size: 1.15rem; margin-top: 1.6rem; }
+      p, li { color: var(--muted); }
+      .back {
+        display: inline-block;
+        margin-bottom: 1.25rem;
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .back:hover { text-decoration: underline; }
+      .cta {
+        display: inline-block;
+        margin-top: 1.5rem;
+        padding: 0.75rem 1.5rem;
+        background: #1d4ed8;
+        color: #ffffff;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="./index.html">&larr; Back to Arrow Escape</a>
+      <h1>How to Play Arrow Escape</h1>
+      <p>Arrow Escape is a clean logic puzzle where every arrow tile wants to leave the board in the direction it points. Clear every arrow to complete the level.</p>
+
+      <h2>Core Rules</h2>
+      <ol>
+        <li><strong>Check the lane ahead:</strong> An arrow can exit only when no other arrow or stone block sits between its tip and the edge of the board.</li>
+        <li><strong>Tap or click to launch:</strong> Selecting a clear arrow slides it smoothly off the board, opening new lanes for arrows behind it.</li>
+        <li><strong>Avoid blocked taps:</strong> Selecting a blocked arrow triggers a brief shake and highlights the exact blocker. In Standard mode you have 3 hearts per level; switch to Relaxed Mode in Settings for unlimited attempts.</li>
+        <li><strong>Long arrows &amp; stone blocks:</strong> Medium and higher levels introduce 2-cell arrows and fixed stone blockers that never move.</li>
+      </ol>
+
+      <h2>Stars &amp; Streaks</h2>
+      <ul>
+        <li><strong>3 Stars:</strong> Zero mistakes, zero hints, and cleared within par time.</li>
+        <li><strong>2 Stars:</strong> At most 1 mistake and 1 hint used.</li>
+        <li><strong>1 Star:</strong> Board cleared.</li>
+      </ul>
+
+      <h2>Keyboard Shortcuts</h2>
+      <ul>
+        <li><strong>Z:</strong> Undo last arrow exit</li>
+        <li><strong>H:</strong> Highlight a guaranteed-clear arrow</li>
+        <li><strong>R:</strong> Restart the current level</li>
+        <li><strong>M:</strong> Mute or unmute sound effects</li>
+        <li><strong>Esc / P:</strong> Pause or resume</li>
+      </ul>
+
+      <a class="cta" href="./index.html">Play Arrow Escape</a>
+    </main>
+  </body>
+</html>
